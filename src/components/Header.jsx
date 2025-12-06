@@ -1,5 +1,5 @@
 import { memo } from 'react';
-import Logo from '../img/Logo.png';
+import Logo from '../img/logo.png';
 import { CiSearch } from 'react-icons/ci';
 import { SlBasket } from 'react-icons/sl';
 import { Button } from 'antd';
